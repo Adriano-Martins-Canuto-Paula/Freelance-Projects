@@ -1,43 +1,32 @@
-# Projetos Freelancers
+# Freelance Projects
 
-Este repositório reúne **projetos desenvolvidos como freelancer**, com foco em soluções digitais aplicadas a **necessidades reais de clientes**. Os trabalhos aqui apresentados envolvem principalmente **desenvolvimento web**, com atenção à identidade visual, usabilidade e objetivos comerciais de cada projeto.
+This repository gathers projects developed as a freelancer, focusing on digital solutions applied to real-world client needs. The work presented here primarily involves web development, with close attention to visual identity, usability, and each project's commercial goals.
 
-Cada projeto possui uma descrição resumida, explicando o **contexto**, o **objetivo** e a **solução entregue**, servindo como portfólio técnico e profissional.
-
----
-
-## Projetos
-
-### 🔹 Landing Page — Ebenezer
-
-Projeto de **landing page institucional** desenvolvido para a empresa **Ebenezer**, com o objetivo de **melhorar a visibilidade web da marca** e fortalecer sua presença digital.
-
-A página foi pensada para apresentar de forma clara:
-- A identidade da empresa
-- Seus produtos e serviços
-- Endereço físico
-- Formas de contato
-
-O principal objetivo do projeto foi **atrair o público online** e **converter visitantes em potenciais clientes**, direcionando-os para os canais de contato da empresa, facilitando o processo de compra e comunicação.
-
-**Tipo:** Landing Page  
-**Foco:** Visibilidade online e conversão  
-**Status:** Concluído
+Each project includes a brief overview explaining its context, objective, and delivered solution, serving as a technical and professional portfolio.
 
 ---
 
-## Objetivo do Repositório
+## Confidentiality & Repository Structure
 
-- Centralizar projetos freelancers
-- Demonstrar experiência prática com clientes reais
-- Servir como portfólio para oportunidades profissionais
+To protect client privacy, intellectual property, and business security, many of the projects listed here do not expose full source code, proprietary business logic, or sensitive data. 
+
+For this reason, several entries are published as visual prototypes, front-end interfaces, or partial implementations—often prefixed with **`design-projectname`** rather than the complete production system.
 
 ---
 
-## Tecnologias Utilizadas
-As tecnologias variam conforme o projeto, podendo incluir:
+## Repository Objectives
+
+- Centralize freelance work in one organized space
+- Demonstrate hands-on experience delivering solutions for real clients
+- Serve as a technical portfolio for future career opportunities
+
+---
+
+## Technologies Used
+
+Depending on the scope of each project, the stack may include:
+
 - HTML
 - CSS
 - JavaScript
-- Git e GitHub
-
+- Git and GitHub
